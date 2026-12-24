@@ -1,3 +1,7 @@
+
+功能已经被合并进 [NegativeEncoder](https://github.com/zyzsdy/NegativeEncoder) 本项目不再维护！
+
+
 # static-movie-generator
 
 本程序使用静态图片生成y4m格式的视频，并带有专辑封面自动风格转换功能。
